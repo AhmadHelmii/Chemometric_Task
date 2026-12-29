@@ -5,7 +5,7 @@
 
 An end-to-end, leakage-free chemometrics pipeline for **Near-Infrared (NIR) calibration transfer** across 7 NeoSpectra scanners (`3921.6 – 7407.3 cm⁻¹`, 257 aligned wavenumber channels), predicting **TLC/SUM (%)** and **Starch/SUM (%)** with automated out-of-domain governance (`ReviewFlagger`) and strict holdout deployment on an unseen production scanner.
 
-> **Full Project Folder (Google Drive):** [Open Complete Project Folder on Google Drive](PUT_YOUR_DRIVE_LINK_HERE)  
+> **Full Project Folder (Google Drive):** [Open Complete Project Folder on Google Drive](https://drive.google.com/drive/folders/1Cv7jrNYdhx33aUbsL8qCVSp5Q86bgHo3?usp=drive_link)  
 > **Viewing the Interactive Report:** GitHub displays raw source code for `.html` files. To view the interactive charts and What-If Standards Sandbox, **download `report.html` locally (from this repository or the Google Drive folder) and open it in any web browser** (100% self-contained offline file with embedded Plotly.js — no internet connection required).
 
 ---
