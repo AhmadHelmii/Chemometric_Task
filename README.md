@@ -5,7 +5,8 @@
 
 An end-to-end, leakage-free chemometrics pipeline for **Near-Infrared (NIR) calibration transfer** across 7 NeoSpectra scanners (`3921.6 – 7407.3 cm⁻¹`, 257 aligned wavenumber channels), predicting **TLC/SUM (%)** and **Starch/SUM (%)** with automated out-of-domain governance (`ReviewFlagger`) and strict holdout deployment on an unseen production scanner.
 
-> **Viewing Interactive Reports:** GitHub displays raw source code for `.html` files. To view the interactive charts, What-If Standards Sandbox, and Live Blind Prediction Cockpit, **download `report.html` and `roadmap_tracker.html` locally and open them in any web browser** (both are 100% self-contained offline files with embedded Plotly.js — no internet connection required).
+> **Full Project Folder (Google Drive):** [Open Complete Project Folder on Google Drive](PUT_YOUR_DRIVE_LINK_HERE)  
+> **Viewing the Interactive Report:** GitHub displays raw source code for `.html` files. To view the interactive charts and What-If Standards Sandbox, **download `report.html` locally (from this repository or the Google Drive folder) and open it in any web browser** (100% self-contained offline file with embedded Plotly.js — no internet connection required).
 
 ---
 
@@ -58,6 +59,5 @@ To mirror real-world fleet deployment and eliminate optimistic bias, all 7 scann
 ├── requirements.txt           # Python dependencies
 ├── predictions.csv            # Final 42 blind predictions (exact required schema)
 ├── report.html                # Offline interactive technical review report (Plotly.js embedded)
-├── roadmap_tracker.html       # Offline interactive visual roadmap, blind cockpit & Q&A cards
 ├── src/                       # Modular Python pipeline (audit, CV, transfer, flagger, inference)
 └── tests/                     # Automated pytest suite (5/5 leakage, schema & parity checks)
